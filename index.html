@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8d7e7">
+  <meta name="description" content="Một món quà sinh nhật nhỏ xinh được tạo riêng dành cho anh.">
+  <title>Pink Dream — Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main>
+    <section class="scene scene-door is-active" id="scene-door" aria-label="Cánh cửa bí mật">
+      <div class="door-layout">
+        <div class="door-art" aria-hidden="true">
+          <div class="door-arch"><div class="door-leaf"><span class="door-star">✦</span><span class="door-knob"></span></div></div>
+          <img class="chibi" src="assets/images/chibi-girl.svg" alt="Nhân vật chibi bạn gái">
+          <div class="floor-shadow"></div>
+        </div>
+        <div class="intro">
+          <p class="eyebrow">A LITTLE WORLD MADE JUST FOR YOU</p>
+          <h1>Welcome to<br><em>Pink Dream</em></h1>
+          <p class="lead">Có một điều bất ngờ đang chờ anh phía sau cánh cửa này…</p>
+          <button class="button button-primary" id="knockButton">Gõ cửa nhà em <span>♡</span></button>
+          <form class="password-panel" id="passwordForm" hidden>
+            <label for="passwordInput">Mật khẩu bí mật của chúng mình</label>
+            <div class="password-row">
+              <input id="passwordInput" type="password" placeholder="Nhập mật khẩu…" autocomplete="off">
+              <button class="button button-primary" type="submit">Mở cửa</button>
+            </div>
+            <p class="form-message" id="passwordMessage" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+      <div class="bottom-note">SCROLL LESS · FEEL MORE · MADE WITH LOVE</div>
+    </section>
+
+    <section class="scene scene-bouquet" id="scene-bouquet" aria-label="Bó hoa kỷ niệm dành tặng anh">
+      <div class="section-inner bouquet-section">
+        <p class="eyebrow">A BOUQUET MADE OF OUR MEMORIES</p>
+        <h2>Một bó hoa dành riêng cho anh</h2>
+        <p class="lead">Không phải những bông hoa bình thường — mỗi cánh hoa là một khoảnh khắc có em và anh.</p>
+        <div class="bouquet-art" id="bouquetArt" aria-label="Bó hoa ảnh kỷ niệm">
+          <svg class="bouquet-botanical" viewBox="0 0 560 500" role="img" aria-label="Bó hoa hồng và lá trang trí">
+            <defs>
+              <linearGradient id="stemGrad" x1="0" x2="1"><stop stop-color="#587b60"/><stop offset=".5" stop-color="#9bb78a"/><stop offset="1" stop-color="#496b55"/></linearGradient>
+              <linearGradient id="paperGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8dce8"/><stop offset=".5" stop-color="#fff8f4"/><stop offset="1" stop-color="#d99bb8"/></linearGradient>
+            </defs>
+            <g class="bouquet-leaves" fill="#719574" stroke="#52765b" stroke-width="2">
+              <path d="M270 420 Q125 320 90 205 Q205 230 270 420Z"/><path d="M282 420 Q390 285 465 205 Q460 340 282 420Z"/>
+              <path d="M260 400 Q150 365 120 300 Q215 305 260 400Z"/><path d="M300 410 Q390 365 425 300 Q345 315 300 410Z"/>
+              <path d="M270 390 Q225 260 250 170 Q315 255 270 390Z"/>
+            </g>
+            <g stroke="url(#stemGrad)" stroke-width="7" fill="none" stroke-linecap="round"><path d="M275 440 Q210 290 130 140"/><path d="M280 440 Q250 260 250 90"/><path d="M285 440 Q330 270 405 135"/><path d="M280 440 Q180 330 205 190"/><path d="M285 440 Q365 335 355 190"/></g>
+            <path class="bouquet-paper" d="M115 245 Q280 300 445 245 L365 485 Q280 510 195 485Z" fill="url(#paperGrad)" stroke="#d99ab7" stroke-width="3"/>
+            <path d="M115 245 Q280 330 445 245" fill="none" stroke="#fff" stroke-width="5" opacity=".9"/>
+            <path d="M280 405 C225 370 210 430 250 450 L280 470 L310 450 C350 430 335 370 280 405Z" fill="#bd6b91" stroke="#fff0f5" stroke-width="3"/>
+            <path d="M280 415 L280 465 M250 425 L220 455 M310 425 L340 455" stroke="#f9dce8" stroke-width="4" fill="none"/>
+          </svg>
+          <button class="bouquet-bloom bloom-1" data-photo="0" aria-label="Mở ảnh kỷ niệm thứ nhất"><img src="assets/images/bouquet-photos/photo-01.jpg" alt="Ảnh kỷ niệm 1"><span>♡</span></button>
+          <button class="bouquet-bloom bloom-2" data-photo="1" aria-label="Mở ảnh kỷ niệm thứ hai"><img src="assets/images/bouquet-photos/photo-02.jpg" alt="Ảnh kỷ niệm 2"><span>♡</span></button>
+          <button class="bouquet-bloom bloom-3" data-photo="2" aria-label="Mở ảnh kỷ niệm thứ ba"><img src="assets/images/bouquet-photos/photo-03.jpg" alt="Ảnh kỷ niệm 3"><span>♡</span></button>
+          <button class="bouquet-bloom bloom-4" data-photo="3" aria-label="Mở ảnh kỷ niệm thứ tư"><img src="assets/images/bouquet-photos/photo-04.jpg" alt="Ảnh kỷ niệm 4"><span>♡</span></button>
+          <button class="bouquet-bloom bloom-5" data-photo="4" aria-label="Mở ảnh kỷ niệm thứ năm"><img src="assets/images/bouquet-photos/photo-05.jpg" alt="Ảnh kỷ niệm 5"><span>♡</span></button>
+          <div class="bouquet-tag">FOREVER YOURS</div>
+        </div>
+        <p class="hint">Bó hoa sẽ được ghép sẵn từ ảnh kỷ niệm của hai bạn — người nhận chỉ nhìn thấy món quà, không cần chọn hay tải ảnh.</p>
+        <button class="button button-primary" data-next="scene-video">Xem món quà tiếp theo ♡</button>
+      </div>
+    </section>
+
+
+
+    <section class="scene scene-video" id="scene-video" aria-label="Video lời chúc sinh nhật">
+      <div class="section-inner video-section">
+        <p class="eyebrow">A LITTLE MOVIE FOR YOU</p>
+        <h2>Món quà dành riêng cho anh</h2>
+        <p class="lead">Hãy dành vài phút để xem hết video này nhé. Em có một điều muốn gửi đến anh. ♡</p>
+        <div class="video-frame video-frame-youtube">
+          <div id="birthdayYoutubePlayer" title="Video sinh nhật của chúng mình"></div>
+        </div>
+        <p class="video-status" id="videoStatus">Chạm nút phát để bắt đầu xem nhé. Anh có thể tạm dừng, tua hoặc đổi tốc độ video. ♡</p>
+        <button class="button button-primary video-continue" id="videoContinueButton" type="button" hidden>Tiếp tục đến khoảnh khắc thổi nến ♡</button>
+      </div>
+    </section>
+
+    <section class="scene scene-cake" id="scene-cake" aria-label="Bánh sinh nhật">
+      <div class="section-inner">
+        <p class="eyebrow">MAKE A WISH</p>
+        <h2>Ước nguyện tuổi mới</h2>
+        <div class="cake-wrap" id="cakeWrap">
+          <img src="assets/images/birthday-cake.svg" alt="Bánh kem sinh nhật" class="cake-image">
+          <div class="real-candles" id="candleFlames" aria-label="Ba ngọn nến đang cháy">
+            <span class="candle candle-one"><i></i></span><span class="candle candle-two"><i></i></span><span class="candle candle-three"><i></i></span>
+          </div>
+          <div class="blow-puff" id="blowPuff" aria-hidden="true">〰 〰 〰</div>
+        </div>
+        <p class="lead" id="cakeMessage">Nhắm mắt, ước một điều thật đẹp. Khi sẵn sàng, hãy chạm nút để thổi nến nhé.</p>
+        <div class="wish-input-wrap" id="wishInputWrap"><input id="secretWish" type="text" maxlength="100" placeholder="Viết điều ước của anh tại đây…" required aria-required="true"><small>Hãy viết một điều ước trước khi thổi nến nhé. Điều ước được lưu trong trình duyệt này.</small></div>
+        <button class="button button-primary" id="blowButton">Thổi nến ✨</button>
+        <button class="button button-soft" id="letterContinueButton" type="button" hidden>Mở bức thư cuối cùng ♡</button>
+      </div>
+    </section>
+
+      <div class="photo-lightbox" id="photoLightbox" hidden role="dialog" aria-modal="true" aria-label="Ảnh kỷ niệm">
+        <button class="lightbox-close" id="closePhoto" aria-label="Đóng ảnh">×</button>
+        <img id="lightboxImage" src="" alt="Ảnh kỷ niệm của hai bạn">
+        <p id="lightboxDate"></p><h3 id="lightboxCaption"></h3>
+      </div>
+
+    <section class="scene scene-letter" id="scene-letter" aria-label="Bức thư gửi anh">
+      <div class="section-inner letter-section">
+        <p class="eyebrow">A LETTER FROM ME TO YOU</p>
+        <h2>Gửi người em thương</h2>
+        <button class="envelope-button" id="openLetterButton" aria-label="Mở phong thư"><img src="assets/images/envelope.svg" alt="Phong thư màu hồng"></button>
+        <p class="lead">Chạm vào phong thư để đọc những điều em muốn nói.</p>
+        <article class="letter-paper" id="letterPaper" hidden></article>
+        <p class="lead letter-ending">Một cái ôm thật lâu, dành riêng cho anh. ♡</p>
+      </div>
+    </section>
+  </main>
+
+  <aside class="audio-control">
+    <button class="audio-button" id="audioToggle" type="button" aria-label="Phát hoặc tạm dừng nhạc">♫ <span>Nhạc tình yêu</span></button>
+    <audio id="backgroundMusic" src="assets/music/your-love-song.mp3" loop preload="none"></audio>
+  </aside>
+  <footer>DESIGNED WITH LOVE · PINK DREAM</footer>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
