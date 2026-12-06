@@ -153,3 +153,58 @@ footer{position:fixed;bottom:7px;left:0;right:0;text-align:center;font-size:8px;
 @keyframes videoButtonReveal{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(max-width:760px){.video-frame{width:min(390px,100%);padding:7px;border-radius:18px}.video-frame video{height:min(62vh,680px);aspect-ratio:9/16}
 .video-frame-youtube{width:100%}.video-status{font-size:11px}.video-control-buttons{gap:6px}.video-control-button{padding:8px 10px}}
+
+
+/* Birthday celebration overlay */
+.scene-cake { position: relative; isolation: isolate; }
+.birthday-fireworks {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 20;
+  opacity: 0;
+}
+.birthday-fireworks.fireworks-visible { opacity: 1; }
+
+/* Saved wishes panel */
+.saved-wishes{width:min(520px,92%);margin:28px auto 0;padding:18px 20px;border:1px solid #f0cddd;border-radius:20px;background:#fff8;text-align:left;color:#80516d}
+.saved-wishes h3{text-align:center;font:600 19px 'Playfair Display',serif;margin:0 0 8px}
+.saved-wishes p{text-align:center;font-size:12px;color:#a17891;margin:8px 0 12px}
+.saved-wishes ul{list-style:none;padding:0;margin:0;max-height:220px;overflow:auto}
+.saved-wishes li{display:flex;flex-direction:column;gap:4px;padding:10px 4px;border-bottom:1px solid #f2dce6;font-size:14px;overflow-wrap:anywhere}
+.saved-wishes li small{font-size:10px;color:#a17891}
+.saved-wishes .button{display:block;margin:14px auto 0}
+
+
+/* POLISHED MICRO-INTERACTIONS + ROMANTIC HEARTS */
+.scene:not(.scene-door)::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;
+  background:radial-gradient(circle at 12% 18%,#fff 0 1px,transparent 2px),
+             radial-gradient(circle at 82% 26%,#fff 0 1.5px,transparent 2.5px),
+             radial-gradient(circle at 68% 82%,#fff 0 1px,transparent 2px);
+  background-size:170px 190px,230px 240px,190px 210px;
+  animation:softTwinkle 7s ease-in-out infinite alternate;
+}
+@keyframes softTwinkle{from{opacity:.22}to{opacity:.62}}
+.scene.is-active .section-inner{animation:contentFloatIn .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes contentFloatIn{from{opacity:0;transform:translateY(18px) scale(.985);filter:blur(2px)}to{opacity:1;transform:none;filter:blur(0)}}
+.button-primary{position:relative;overflow:hidden}
+.button-primary::after{content:"";position:absolute;inset:-120% auto -120% -35%;width:25%;transform:rotate(24deg);background:linear-gradient(90deg,transparent,#ffffff80,transparent);transition:left .7s}
+.button-primary:hover::after{left:130%}
+.cake-wrap::after{content:"";position:absolute;inset:10%;border-radius:50%;pointer-events:none;background:radial-gradient(circle,#ffd7e888,transparent 68%);opacity:0;transform:scale(.65);transition:opacity .7s,transform .7s;z-index:-1}
+.cake-wrap.is-blown::after{opacity:1;transform:scale(1.35)}
+.cake-wrap.is-blown{animation:cakeWishPop .75s cubic-bezier(.2,.8,.2,1)}
+@keyframes cakeWishPop{0%{transform:scale(1)}45%{transform:scale(1.055)}100%{transform:scale(1)}}
+.scene-letter{isolation:isolate}
+.letter-heart-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.floating-letter-heart{position:absolute;bottom:-50px;color:var(--heart-color,#df76a5);font-size:var(--heart-size,22px);opacity:0;filter:drop-shadow(0 5px 9px #d66d9d45);animation:letterHeartRise var(--heart-duration,7s) linear forwards;will-change:transform,opacity}
+@keyframes letterHeartRise{0%{transform:translate3d(0,0,0) rotate(-12deg) scale(.6);opacity:0}12%{opacity:.78}55%{transform:translate3d(var(--heart-drift,30px),-55vh,0) rotate(14deg) scale(1)}100%{transform:translate3d(calc(var(--heart-drift,30px)*-.45),-112vh,0) rotate(38deg) scale(.72);opacity:0}}
+.letter-section{z-index:2}
+.letter-paper{transition:box-shadow .5s}
+.letter-paper.letter-revealed{box-shadow:0 24px 70px #75445f32,0 0 0 8px #fff9,0 0 48px #f3bad5aa}
+.bouquet-bloom{transition:transform .45s cubic-bezier(.2,.8,.2,1),filter .45s}
+.bouquet-bloom:hover{filter:drop-shadow(0 12px 20px #d77ca655)}
+.audio-button{backdrop-filter:blur(14px);box-shadow:0 10px 30px #75445f20}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
